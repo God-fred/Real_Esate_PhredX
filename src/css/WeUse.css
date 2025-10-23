@@ -1,0 +1,60 @@
+/* *{
+    text-align: left;
+} */
+
+.btn1{
+    padding: 15px;
+  width: 150px;
+  height: auto;
+    border: none;
+    border-radius: 15px ;
+    text-align: center;
+    background-color: rgba(231, 200, 115, 1);
+    color: black;
+    /* margin-left:-145px ; */
+}
+
+/* .col-md-6 img{
+
+  
+  background-size: cover;
+   background-position: center;
+} */
+.imgg{
+    margin-top: 30px;
+    min-height:65vh;
+    min-width:100%; 
+    background-size:cover; 
+    background-position:center;
+}
+
+/* .Push{
+    margin: 50px;
+    text-align: left;
+} */
+
+@media only screen and (max-width: 1000px) {
+
+
+.imgg{
+    min-height:100%;
+    min-width:100%; 
+    background-size:cover; 
+    background-position:center;
+} 
+}
+
+@media only screen and (max-width: 1000px) {
+
+
+.word{
+    display: flex;
+    
+}
+.word h1{
+    font-size: 15px;
+}
+.Push h1{
+    font-size: 20px;
+}
+}

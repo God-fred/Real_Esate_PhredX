@@ -1,0 +1,65 @@
+.content{
+    background-color: black;
+    padding: 80px;
+    margin-top: 40px;
+}
+
+.row-1{
+    text-align: left;
+    color: white;
+}
+
+.imageEd{
+border-radius: 50%; 
+  height: 100px;
+  width: 100px;
+}
+
+
+.info{
+    display: flex;
+}
+.portfolio{
+    flex-direction: column;
+}
+
+
+.partners{
+    margin-top: 80px;
+    margin-bottom: 100px;
+}
+/* .container-fluid-part{
+    padding: 40px;
+    background-color: black;
+    border: 20px;
+    border-color: gray;
+} */
+ @media only screen and (max-width:1000px){
+    .ii{
+margin-bottom: 50px;
+    }
+   
+ }
+
+  @media only screen and (max-width:991px){
+    .iccons{
+        display: flex;
+        flex-direction: row;   
+    }
+
+
+   
+ }
+
+ @media only screen and (max-width:500px){
+/* *{
+    font-size: 10px;
+} */
+ }
+
+ @media only screen and (max-width:360px){
+svg{
+    width: 20px;
+    height: 20px;
+}
+ }

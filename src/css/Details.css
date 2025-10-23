@@ -1,0 +1,137 @@
+.app-background1 {
+  
+  background-size: cover ;
+  border-image: fill 0 linear-gradient(#0003, #000);
+  /* background-image: url("https://images.unsplash.com/photo-1723110994499-df46435aa4b3?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=879"); */
+  background-repeat: no-repeat;
+  background-position: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+   margin-top: 30px;
+}
+.i{
+  width: 50%;
+  border-radius: 15px;
+}
+
+.iage
+{
+  margin-top: 30px;
+  display: flex;
+  gap: 30px;
+}
+
+.bt{
+    align-items: center;
+  justify-content: center;
+
+}
+.details-button-1{
+  background: rgb(0, 0, 0);
+  color: #ffffff;
+  padding: 14px 100px;
+  font-size: 16px;
+  border-radius: 20px;
+  margin-top: 30px;
+  cursor: pointer;
+  border: 0;
+  display: inline-flex;
+
+}
+
+.para{
+  font-size: 1.5em;
+}
+
+.text{
+ text-align: left;
+}
+
+.text p{
+  font-size: 16px;
+}
+
+.text h6{
+ text-align: left;
+}
+
+.dets{
+  justify-content: left;
+  text-align: left;
+  
+}
+
+.email{
+  display: flex;
+  gap: 60px;
+  align-items: center;
+ 
+}
+.phone{
+    display: flex;
+  gap: 140px;
+  align-items: center;
+}
+
+.whatsapp{
+    display: flex;
+  gap: 100px;
+  align-items: center;
+}
+
+
+.contact-info{
+ border: 20px;
+  border-radius: 20px;
+  padding: 20px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
+
+.ifex{
+  display: flex;
+  gap: none;
+}
+
+.iamge{
+  display: flex;
+  gap: 15px;
+}
+
+.similartext{
+  text-align: left;
+}
+
+.j{
+  width: 39%;
+  border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.5);
+}
+
+.similartext p{
+  margin-top: -5px;
+}
+
+@media only screen and (max-width:700px){
+
+  .ifex{
+    display: block;
+  }
+
+  .iamge{
+    margin-top: 30px;
+  }
+
+  .j{
+    width: 30%;
+  }
+}
+
+@media only screen and (max-width:801px){
+.i{
+  width: 45%;
+}
+  
+}
