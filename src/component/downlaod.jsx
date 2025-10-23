@@ -4,7 +4,7 @@ import "../css/download.css"
 function Download() {
     return(
         <div>
-            <div className="container" style={{ backgroundColor:" rgb(4, 26, 7)", borderRadius:"20px"}}>
+            <div className="container" style={{ backgroundColor:" rgba(14, 235, 43, 1)", borderRadius:"20px"}}>
                 <div className="row"id="download">
                     <div className="col-md-6" id="download">
                         <div className="txt-info">
