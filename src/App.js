@@ -13,6 +13,16 @@ import Download from './component/downlaod';
 import Footer from './component/footer';
 import Details from "./Pages/Details";
 import Miami from "./Pages/Properties/Miami";
+import Blogs from "./Nav Sections/Blogs";
+import Pages from "./Nav Sections/Pages";
+import Members from "./Nav Sections/Members";
+import Listings from "./Nav Sections/Listings";
+import Cont from "./Nav Sections/Cont";
+import Homme from "./Nav Sections/Homme";
+import List from "./Pages/List1";
+import Login from "./component/Login";
+
+
 
 // preventive maintanance-pro active
 //corrective
@@ -53,7 +63,15 @@ function App() {
      } />
       
         <Route path="/details" element={  <Details/> } /> 
-        <Route path="/miami" element={  <Miami/> } />      
+        <Route path="/miami" element={  <Miami/> } />
+         <Route path="/home" element={  <Homme/> } />  
+        <Route path="/listings" element={  <Listings/> } />   
+        <Route path="/members" element={  <Members/> } />   
+        <Route path="/pages" element={  <Pages/> } />   
+        <Route path="/blogs" element={  <Blogs/> } />   
+        <Route path="/contact" element={  <Cont/> } />  
+        <Route path="/list" element={  <List/> } />
+        <Route path="/login" element={  <Login/> } />   
 </Routes>
          <Footer/>
     </div>

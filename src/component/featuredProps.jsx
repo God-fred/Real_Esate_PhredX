@@ -1,5 +1,5 @@
 import "../css/featuredprops.css"
-
+import { Link } from "react-router-dom";
 function FeaturedProps() {
     return(
         <div style={{marginTop:"50px", marginBottom:"100px"}}>
@@ -24,7 +24,7 @@ function FeaturedProps() {
         <div className="container" >
             
                 <div className="row">
-                    <div class="col-md-4">
+                   <Link to="/list"> <div class="col-md-4">
                         <div className="image" ><div className="captioon"></div>
                             <div class="land" style={{position:'absolute', zIndex:'10'}}>
                             <button type="button" class="btn btn-default">For Sale</button>
@@ -70,8 +70,8 @@ function FeaturedProps() {
                                 <img src="https://images.unsplash.com/photo-1605146769289-440113cc3d00?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8cHJvcGVydGllc3xlbnwwfHwwfHx8MA%3D%3D" class="img-rounded img-responsive" />
                             </div>
                         </div>
-                    </div>
-                    <div class="col-md-4">
+                    </div></Link> 
+                  <Link to="/list"><div class="col-md-4">
                         <div className="image" ><div className="captioon"></div>
                             <div class="land" style={{position:'absolute', zIndex:'10'}}>
                            
@@ -159,7 +159,7 @@ function FeaturedProps() {
                              </div>
                             <img src="https://images.unsplash.com/photo-1558036117-15d82a90b9b1?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTV8fHByb3BlcnRpZXN8ZW58MHx8MHx8fDA%3D" class="img-rounded img-responsive"/>
                         </div>
-                    </div>
+                    </div></Link>   
                     
 
                 </div>
@@ -168,7 +168,7 @@ function FeaturedProps() {
              <div className="container" >
                 <div className="row" >
                     
-                    <div class="col-md-4">
+                 <Link to="/list">  <div class="col-md-4">
                         <div className="image" ><div className="captioon"></div>
                             <div class="land" style={{position:'absolute', zIndex:'10'}}>
                            
@@ -213,8 +213,8 @@ function FeaturedProps() {
                              </div>
                             <img src="https://images.unsplash.com/photo-1634344656611-0773d8dbbe2c?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8N3x8cHJvcGVydGllc3xlbnwwfHwwfHx8MA%3D%3D" class="img-rounded img-responsive"/>
                         </div>
-                    </div>
-                    <div class="col-md-4">
+                    </div></Link>  
+                   <Link to="/list">  <div class="col-md-4">
                         <div className="image" ><div className="captioon"></div>
                             <div class="land" style={{position:'absolute', zIndex:'10'}}>
                            
@@ -259,7 +259,8 @@ function FeaturedProps() {
                              </div>
                             <img src="https://images.unsplash.com/photo-1592595896551-12b371d546d5?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTJ8fHByb3BlcnRpZXN8ZW58MHx8MHx8fDA%3D" class="img-rounded img-responsive"/>
                         </div>
-                    </div><div class="col-md-4">
+                    </div></Link>
+                     <Link to="/list"><div class="col-md-4">
                         <div className="image" ><div className="captioon"></div>
                             <div class="land" style={{position:'absolute', zIndex:'10'}}>
                            
@@ -304,13 +305,13 @@ function FeaturedProps() {
                              </div>
                             <img src="https://images.unsplash.com/photo-1560185127-6ed189bf02f4?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MjB8fHByb3BlcnRpZXN8ZW58MHx8MHx8fDA%3D" class="img-rounded img-responsive"/>
                         </div>
-                    </div>
+                    </div></Link>
                     
 
                 </div>
 
             </div> 
-            <button type="button" class="btn btn-primary" style={{marginTop:'30px',padding:'10px', fontSize:'15px'}}>See All Listings</button>
+           <Link to="/listings"> <button type="button" class="btn btn-primary" style={{marginTop:'30px',padding:'10px', fontSize:'15px'}}>See All Listings</button></Link>
         
     </div>
     )
